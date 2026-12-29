@@ -1,0 +1,6 @@
+streamlit
+numpy<2
+opencv-python<4.10
+ultralytics
+pytesseract
+packaging<26
